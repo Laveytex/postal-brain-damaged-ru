@@ -1,0 +1,23 @@
+# 1902 DLC_CasinoAssets: pink neon "Fuck" on brushed gold -> «Хрен!». The gold is brushed vertically, so the old tube
+# and its glow are replaced by a vertical clone from the clean gold above (streaks stay continuous); new tube =
+# Comic Sans Bold Italic (user's pick 3 of 5, 2026-10-19) in the original tube colour with a slightly deeper outline.
+
+[[texture]]
+id = "1902"
+
+[[texture.op]]
+type = "erase"
+region = { box = [140, 292, 284, 343] }
+mask = { kind = "near", radius = 2, of = { kind = "colour", rgb = [235, 90, 215], tol = 100 } }
+method = "clone"
+offset = [0, -46]
+
+[[texture.op]]
+type = "text"
+text = "Хрен!"
+font = "comicz.ttf"
+fit = "fit"
+box = [147, 293, 280, 339]
+colour = [246, 90, 226]
+stroke = 3
+stroke_colour = [226, 72, 206]

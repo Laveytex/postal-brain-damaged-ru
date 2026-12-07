@@ -1,0 +1,20 @@
+# 0873 Shop_Stands: CALL of SUSHI (thin condensed serif on a mottled white label, turned 90° CW) -> ЗОВ СУШИ
+# (parody of Call of Duty / «Зов долга»): hard-pixel Times 12 turned 90° CW (asset 0873-zov-sushi.png, pixel_ttf.py),
+# ink (58,61,68). Old letters refilled by pull-push + grain from a clean label corner (patch copied stains
+# next to the letters).
+
+[[texture]]
+id = "0873"
+
+[[texture.op]]
+type = "erase"
+region = { box = [452, 402, 466, 465] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [459, 381, 466, 389], sigma = 1.0, gain = 1.0, seed = 8732 }
+
+[[texture.op]]
+type = "asset"
+path = "0873-zov-sushi.png"
+fit = "fixed"
+box = [454, 401, 463, 464]

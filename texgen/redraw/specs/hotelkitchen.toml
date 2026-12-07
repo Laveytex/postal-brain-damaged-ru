@@ -1,0 +1,104 @@
+# 1699 DLC_HoetelKitchenAssets (twin 0653 gets the same overlay from the patcher). Duner is NOT translated: in game it is
+# a 3-D letter mesh (UV traces every letter outline, mesh DLC_HoetelKitchen), so a texture change cannot alter it.
+# RECEPTION (engraved serif, rotated 90° CW on a vertical gold strip x 100–157, y 637–945) -> РЕСЕПШН: erased by two
+# clones along the brushing (vertical), text Times Bold (tracking 3), dark with a yellow bevel toward the text bottom (= texture -x).
+
+[[texture]]
+id = "1699"
+
+[[texture.op]]
+type = "erase"
+region = { box = [112, 756, 134, 823] }
+mask = { kind = "all" }
+method = "clone"
+offset = [0, -100]
+feather = 3
+
+[[texture.op]]
+type = "erase"
+region = { box = [112, 815, 134, 892] }
+mask = { kind = "all" }
+method = "clone"
+offset = [0, -100]
+feather = 3
+
+[[texture.op]]
+type = "text"
+text = "РЕСЕПШН"
+font = "timesbd.ttf"
+fit = "fit"
+quad = [[131, 759], [131, 888], [115, 888], [115, 759]]
+colour = [40, 38, 34]
+tracking = 3
+shadow = { dx = 0, dy = 1, blur = 0, colour = [235, 205, 80], opacity = 0.75 }
+
+# Burger poster: BURGIR (yellow pixel letters on speckled dark grey) -> БУРГИР, hard-pixel Tahoma Bold 10 asset.
+[[texture.op]]
+type = "erase"
+region = { box = [396, 1000, 437, 1010] }
+mask = { kind = "saturation", min = 40, grow = 1 }
+method = "pullpush"
+grain = { ref = [400, 1010, 440, 1016], sigma = 1.0, gain = 1.0, seed = 16991 }
+
+[[texture.op]]
+type = "asset"
+path = "1699-burgir.png"
+fit = "fixed"
+box = [396, 1001, 437, 1008]
+
+# Paper poster: GOOD (struck through) FOOD -> ВКУСНАЯ (struck through) ЕДА, black hard-pixel Tahoma Bold 8 assets and a
+# 1-px strike line (1699-strike.png) where the old one was (y 957). Paper refilled by patch from the clean side
+# margins (pull-push left a 10-level darker smear between the lines).
+[[texture.op]]
+type = "erase"
+region = { box = [455, 953, 493, 961] }
+mask = { kind = "luminance", max = 212, grow = 2 }
+method = "patch"
+patch = 5
+seed = 16992
+source = [[450, 946, 456, 976], [490, 946, 497, 976]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [458, 961, 490, 969] }
+mask = { kind = "luminance", max = 212, grow = 2 }
+method = "patch"
+patch = 5
+seed = 16993
+source = [[450, 946, 456, 976], [490, 946, 497, 976]]
+
+[[texture.op]]
+type = "asset"
+path = "1699-vkusnaya.png"
+fit = "fixed"
+box = [455, 954, 490, 960]
+
+[[texture.op]]
+type = "asset"
+path = "1699-strike.png"
+fit = "fixed"
+box = [452, 957, 494, 958]
+
+[[texture.op]]
+type = "asset"
+path = "1699-eda.png"
+fit = "fixed"
+box = [464, 962, 482, 969]
+
+# Coffee poster: Cuffee (dark brush script on orange, rising to the right) -> Кохфе (pun kept): hard-pixel Lobster 25 rising 1 px per 10
+# (asset 1699-kokhfe.png, pixel_ttf slope -0.1), ink (32,42,30).
+# Orange refilled by patch from the clean poster areas around (donors only above/right: below are the cup's steam and motion lines).
+[[texture.op]]
+type = "erase"
+region = { box = [503, 919, 576, 955] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 16994
+source = [[502, 912, 576, 920], [562, 936, 576, 955]]
+
+[[texture.op]]
+type = "asset"
+path = "1699-kokhfe.png"
+fit = "fixed"
+box = [503, 922, 570, 954]

@@ -1,0 +1,19 @@
+# 1377 UmDrilla: «drill / baby / drill» (tiny black handwriting on a light patch of the yellow body) -> «сверли / детка /
+# сверли»: hand-drawn 3-4x5 pixel letters (pixel_text.py g35), three stacked lines (asset 1377-sverli.png, stack_assets.py),
+# ink (35,30,12). «nae nae» (dance meme) and ARSCH stay.
+
+[[texture]]
+id = "1377"
+
+[[texture.op]]
+type = "erase"
+region = { box = [326, 454, 346, 483] }
+mask = { kind = "luminance", max = 110, grow = 1 }
+method = "pullpush"
+grain = { ref = [322, 483, 346, 489], sigma = 1.0, gain = 1.0, seed = 13771 }
+
+[[texture.op]]
+type = "asset"
+path = "1377-sverli.png"
+fit = "fixed"
+box = [323, 457, 348, 479]

@@ -9,7 +9,7 @@ id = "1673"
 
 [[texture.op]]
 type = "erase"
-region = { poly = [[6, 0], [214, 0], [214, 47], [190, 47], [186, 52], [180, 52], [180, 66], [6, 66]] }
+region = { poly = [[6, 0], [214, 0], [214, 47], [190, 47], [186, 52], [180, 52], [180, 58], [172, 66], [6, 66]] }
 mask = { kind = "all" }
 method = "flat"
 colour = [0, 0, 0]
@@ -20,12 +20,25 @@ path = "1673-wire.png"
 fit = "fixed"
 box = [6, 9, 211, 50]
 
+# 2026-10-19: in game the truck body hides sign pixels below the original letters' bottom line (the О was cut), so
+# the letters follow the original silhouette: К drops low like the old "k", РОЧЧИ sit on the old bottom line (~47 → 40).
 [[texture.op]]
 type = "text"
-text = "КРОЧЧИ"
+text = "К"
 font = "comicbd.ttf"
 fit = "fill_box"
-quad = [[6, 24], [206, 2], [206, 46], [6, 68]]
+quad = [[6, 27], [33, 24], [33, 59], [6, 65]]
+jitter = { rotate = 6, shift = 0.07, scale = 0.08, seed = 7 }
+colour = [247, 186, 12]
+stroke = 2
+stroke_colour = [69, 42, 20]
+
+[[texture.op]]
+type = "text"
+text = "РОЧЧИ"
+font = "comicbd.ttf"
+fit = "fill_box"
+quad = [[33, 18], [206, 1], [206, 40], [33, 47]]
 jitter = { rotate = 6, shift = 0.07, scale = 0.08, seed = 7 }
 colour = [247, 186, 12]
 stroke = 2

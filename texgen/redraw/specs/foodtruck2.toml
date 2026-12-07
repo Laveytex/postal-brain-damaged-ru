@@ -1,0 +1,88 @@
+# 1812 Food_Truck_02: hand-written menu (lines ~6 px tall, 1-px dark strokes on mottled pink paper; prices stay) and the
+# green arrow sign PROBABLY -> НАВЕРНОЕ. Menu wording shortened so it fits before the prices at this size (user may
+# override): Dog kebab -> Пёс-кебаб, Hot dog -> Хот-дог, Fur & Chips -> Мех с фри, Badger -> Барсук,
+# Cheese-badger -> Чиз-барсук. Antialiased TTF at 6 px is mush, so the lines are hard-pixel Tahoma 8 assets
+# (1812-menu-*.png from host helper pixel_ttf.py), ink (64,50,60).
+
+[[texture]]
+id = "1812"
+
+[[texture.op]]
+type = "erase"
+region = { box = [29, 424, 65, 433] }
+mask = { kind = "luminance", max = 120, grow = 1 }
+method = "pullpush"
+grain = { ref = [40, 472, 62, 478], sigma = 1.0, gain = 1.0, seed = 1813 }
+
+[[texture.op]]
+type = "asset"
+path = "1812-menu-1.png"
+fit = "fixed"
+box = [30, 425, 65, 432]
+
+[[texture.op]]
+type = "erase"
+region = { box = [29, 433, 63, 442] }
+mask = { kind = "luminance", max = 120, grow = 1 }
+method = "pullpush"
+grain = { ref = [40, 472, 62, 478], sigma = 1.0, gain = 1.0, seed = 1814 }
+
+[[texture.op]]
+type = "asset"
+path = "1812-menu-2.png"
+fit = "fixed"
+box = [31, 434, 58, 440]
+
+[[texture.op]]
+type = "erase"
+region = { box = [29, 442, 67, 450] }
+mask = { kind = "luminance", max = 120, grow = 1 }
+method = "pullpush"
+grain = { ref = [40, 472, 62, 478], sigma = 1.0, gain = 1.0, seed = 1815 }
+
+[[texture.op]]
+type = "asset"
+path = "1812-menu-3.png"
+fit = "fixed"
+box = [30, 442, 67, 449]
+
+[[texture.op]]
+type = "erase"
+region = { box = [29, 450, 62, 459] }
+mask = { kind = "luminance", max = 120, grow = 1 }
+method = "pullpush"
+grain = { ref = [40, 472, 62, 478], sigma = 1.0, gain = 1.0, seed = 1816 }
+
+[[texture.op]]
+type = "asset"
+path = "1812-menu-4.png"
+fit = "fixed"
+box = [31, 451, 55, 458]
+
+[[texture.op]]
+type = "erase"
+region = { box = [27, 461, 71, 470] }
+mask = { kind = "luminance", max = 120, grow = 1 }
+method = "pullpush"
+grain = { ref = [40, 472, 62, 478], sigma = 1.0, gain = 1.0, seed = 1817 }
+
+[[texture.op]]
+type = "asset"
+path = "1812-menu-5.png"
+fit = "fixed"
+box = [29, 462, 70, 470]
+
+# PROBABLY: green marker letters on the dark olive (gradient) inside of the arrow; НАВЕРНОЕ has the same 8 letters,
+# hard-pixel Comic Sans Bold 13 (asset 1812-probably.png), sheared down 4 px over
+# its length like the old word and the plank (pixel_ttf slope 0.053), colour (33,125,66).
+[[texture.op]]
+type = "erase"
+region = { box = [231, 438, 313, 454] }
+mask = { kind = "channel_dominance", channel = "g", ratio = 1.2, min = 60, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "1812-probably.png"
+fit = "fixed"
+box = [234, 440, 310, 454]

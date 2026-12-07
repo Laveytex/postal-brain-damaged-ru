@@ -1,0 +1,87 @@
+# 1658 PissGun_BC: MASTURBLASTER 3000 logo (silver letters, dark-blue outline, gold "3000" overlapping the word's lower
+# middle) -> ДРОЧЕМЁТ 3000; only the word is replaced, "3000" stays. Two copies: horizontal and vertical (rotated 90°
+# CCW, reads bottom-to-top). The word is erased around the 3000 block (three regions each) and the green fabric is
+# rebuilt by patch from clean green nearby; new word = metal-band logo sheet drawn by ChatGPT (imgloop job
+# postal-ru-drochemet v1, user's choice of style; asset 1658-drochemet.png), slightly stretched, reaching under
+# the 3000, which is laid back on top from the original (assets 1658-3000-*.png, host helper cut_piece.py). BUD LIGHT stays.
+
+[[texture]]
+id = "1658"
+
+[[texture.op]]
+type = "erase"
+region = { box = [352, 259, 392, 295] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16581
+source = [[340, 238, 500, 257], [325, 262, 349, 300], [491, 262, 508, 300]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [390, 259, 450, 288] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16582
+source = [[340, 238, 500, 257], [325, 262, 349, 300], [491, 262, 508, 300]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [448, 259, 488, 295] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16583
+source = [[340, 238, 500, 257], [325, 262, 349, 300], [491, 262, 508, 300]]
+
+[[texture.op]]
+type = "asset"
+path = "1658-drochemet.png"
+fit = "fill_box"
+box = [356, 260, 483, 294]
+
+[[texture.op]]
+type = "asset"
+path = "1658-3000-h.png"
+fit = "fixed"
+box = [391, 291, 449, 312]
+
+[[texture.op]]
+type = "erase"
+region = { box = [633, 848, 666, 892] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16584
+source = [[620, 850, 633, 985], [668, 850, 690, 888], [668, 952, 690, 985]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [633, 890, 662, 950] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16585
+source = [[620, 850, 633, 985], [668, 850, 690, 888], [668, 952, 690, 985]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [633, 948, 667, 986] }
+mask = { kind = "any", grow = 2, of = [ { kind = "luminance", min = 140 }, { kind = "channel_dominance", channel = "b", ratio = 1.15 } ] }
+method = "patch"
+patch = 7
+seed = 16586
+source = [[620, 850, 633, 985], [668, 850, 690, 888], [668, 952, 690, 985]]
+
+[[texture.op]]
+type = "asset"
+path = "1658-drochemet.png"
+fit = "fill_box"
+quad = [[634, 980], [634, 856], [667, 856], [667, 980]]
+
+[[texture.op]]
+type = "asset"
+path = "1658-3000-v.png"
+fit = "fixed"
+box = [665, 892, 686, 945]

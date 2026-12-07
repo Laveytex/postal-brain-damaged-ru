@@ -1,0 +1,23 @@
+# 0739 DLC_Toilet_Statue: «Golden Throne of Earth» (gothic, dark gold-brown on the gold strip x 940–975, mirrored and
+# turned: readable after mirror + 90° CCW) -> «Золотой Трон Земли»: blackletter sheet drawn by ChatGPT (imgloop job
+# postal-ru-throne v1; asset 0739-throne.png) mapped by a transposing quad (= mirror + turn), recoloured to the old
+# ink; the old letters are refilled by patch from the clean gold at both ends of the strip.
+
+[[texture]]
+id = "0739"
+
+[[texture.op]]
+type = "erase"
+region = { box = [940, 280, 976, 468] }
+mask = { kind = "near", radius = 1, of = { kind = "colour", rgb = [160, 118, 6], tol = 50 } }
+method = "patch"
+patch = 7
+seed = 7391
+source = [[940, 246, 976, 281], [940, 466, 976, 488]]
+
+[[texture.op]]
+type = "asset"
+path = "0739-throne.png"
+fit = "fill_box"
+quad = [[944, 288], [944, 460], [966, 460], [966, 288]]
+recolour = { mode = "set", colour = [128, 92, 5] }

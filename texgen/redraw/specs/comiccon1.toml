@@ -3,7 +3,8 @@
 # baseline (Arial Narrow Bold Italic — real Cyrillic italic, soft dark-teal drop shadow; the cyan banner is a plain gradient, so the letters plus a
 # 9 px margin (old soft shadow) are erased and rebuilt by pull-push; boxes include the shadow extent); SORRY / THE GAME IS POSTPONED (marker on yellow, five copies,
 # four with a red/green "glitch") → ИЗВИНИТЕ / ИГРА ПЕРЕНЕСЕНА in Ink Free (glitch = green copy −2 px, red copy +2 px,
-# dark core). Kept in English: DAMN! HOLY SHIT (over artwork), IT TAKES FIVE (allowed by ТЗ), game titles.
+# dark core). Copies on the roll-up stand (UV x 318.6–434.8) and the flag (UV x 258.5–381.6) are kept off the panel
+# edges (in game the first letter was cut, 2026-10-19). Kept in English: DAMN! HOLY SHIT (over artwork), IT TAKES FIVE (allowed by ТЗ), game titles.
 
 [[texture]]
 id = "0941"
@@ -112,16 +113,24 @@ opacity = 0.55
 
 [[texture.op]]
 type = "erase"
-region = { box = [320, 482, 398, 512] }
+region = { box = [318, 482, 400, 512] }
 mask = { kind = "any", grow = 1, of = [ { kind = "saturation", max = 200 }, { kind = "channel_dominance", channel = "r", ratio = 1.3 }, { kind = "channel_dominance", channel = "g", ratio = 1.3 } ] }
 method = "pullpush"
+
+# panel's first columns: pull-push pulls in the black gap at x=317, so copy clean yellow from the middle of the erased area
+[[texture.op]]
+type = "erase"
+region = { box = [318, 484, 331, 510] }
+mask = { kind = "all" }
+method = "clone"
+offset = [40, 0]
 
 [[texture.op]]
 type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [320, 485, 412, 508]
+box = [329, 486, 417, 507]
 colour = [60, 220, 60]
 
 [[texture.op]]
@@ -129,7 +138,7 @@ type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [324, 487, 416, 510]
+box = [333, 488, 421, 509]
 colour = [225, 40, 40]
 
 [[texture.op]]
@@ -137,7 +146,7 @@ type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [322, 486, 414, 509]
+box = [331, 487, 419, 508]
 colour = [30, 30, 20]
 opacity = 0.55
 
@@ -239,7 +248,7 @@ type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [262, 742, 350, 763]
+box = [266, 742, 352, 763]
 colour = [60, 220, 60]
 
 [[texture.op]]
@@ -247,7 +256,7 @@ type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [266, 744, 354, 765]
+box = [270, 744, 356, 765]
 colour = [225, 40, 40]
 
 [[texture.op]]
@@ -255,7 +264,7 @@ type = "text"
 text = "ИЗВИНИТЕ"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [264, 743, 352, 764]
+box = [268, 743, 354, 764]
 colour = [30, 30, 20]
 opacity = 0.55
 
@@ -270,7 +279,7 @@ type = "text"
 text = "ИГРА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [266, 768, 320, 784]
+box = [269, 768, 323, 784]
 colour = [60, 220, 60]
 
 [[texture.op]]
@@ -278,7 +287,7 @@ type = "text"
 text = "ИГРА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [270, 770, 324, 786]
+box = [273, 770, 327, 786]
 colour = [225, 40, 40]
 
 [[texture.op]]
@@ -286,7 +295,7 @@ type = "text"
 text = "ИГРА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [268, 769, 322, 785]
+box = [271, 769, 325, 785]
 colour = [30, 30, 20]
 opacity = 0.55
 
@@ -295,7 +304,7 @@ type = "text"
 text = "ПЕРЕНЕСЕНА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [266, 785, 379, 801]
+box = [269, 785, 376, 801]
 colour = [60, 220, 60]
 
 [[texture.op]]
@@ -303,7 +312,7 @@ type = "text"
 text = "ПЕРЕНЕСЕНА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [270, 787, 383, 803]
+box = [273, 787, 380, 803]
 colour = [225, 40, 40]
 
 [[texture.op]]
@@ -311,7 +320,7 @@ type = "text"
 text = "ПЕРЕНЕСЕНА"
 font = "Inkfree.ttf"
 fit = "fit"
-box = [268, 786, 381, 802]
+box = [271, 786, 378, 802]
 colour = [30, 30, 20]
 opacity = 0.55
 

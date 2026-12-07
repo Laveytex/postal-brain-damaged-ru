@@ -1,0 +1,122 @@
+# 0556 Rocket_Launcher_BC (ханжомёт) + 0252 T_Boss_Grenade: same atlas layout, done identically.
+# «Dum is cool :3» (small white sans, runs down the pale green strip, letter tops toward +x) -> «Дум рулит :3»:
+# hard-pixel Arial 13 turned 90° CW (asset 0556-dum.png, host helper pixel_ttf.py), colour (210,218,196).
+# Stickers HOLY SH*T x2 -> ВОТ / ДЕРЬМО, FUK -> ХРЕН: felt-tip marker sheet drawn by ChatGPT (imgloop job
+# postal-ru-stickers v1; assets 0556-votdermo.png, 0556-khren.png), recoloured to the old ink, mapped by quads with
+# the same 90° turns as the old stickers.
+
+[[texture]]
+id = "0556"
+
+[[texture.op]]
+type = "erase"
+region = { box = [121, 588, 138, 684] }
+mask = { kind = "luminance", min = 152, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0556-dum.png"
+fit = "fixed"
+box = [124, 597, 137, 675]
+
+# stickers: HOLY SH*T (turned 90° CCW), HOLY SH*T (turned 90° CW), FUK (turned 90° CCW)
+[[texture.op]]
+type = "erase"
+region = { box = [974, 704, 1012, 738] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [995, 696, 1005, 706], sigma = 1.0, gain = 1.0, seed = 5561 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-votdermo.png"
+fit = "fit"
+quad = [[975, 737], [975, 705], [1011, 705], [1011, 737]]
+recolour = { mode = "set", colour = [80, 70, 64] }
+
+[[texture.op]]
+type = "erase"
+region = { box = [980, 758, 1017, 791] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [1000, 791, 1010, 801], sigma = 1.0, gain = 1.0, seed = 5562 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-votdermo.png"
+fit = "fit"
+quad = [[1016, 759], [1016, 790], [981, 790], [981, 759]]
+recolour = { mode = "set", colour = [80, 70, 64] }
+
+[[texture.op]]
+type = "erase"
+region = { box = [952, 980, 984, 1017] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [978, 998, 988, 1008], sigma = 1.0, gain = 1.0, seed = 5563 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-khren.png"
+fit = "fit"
+quad = [[953, 1016], [953, 981], [983, 981], [983, 1016]]
+recolour = { mode = "set", colour = [84, 66, 70] }
+
+[[texture]]
+id = "0252"
+
+[[texture.op]]
+type = "erase"
+region = { box = [121, 588, 138, 684] }
+mask = { kind = "luminance", min = 152, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0556-dum.png"
+fit = "fixed"
+box = [124, 597, 137, 675]
+
+# stickers: HOLY SH*T (turned 90° CCW), HOLY SH*T (turned 90° CW), FUK (turned 90° CCW)
+[[texture.op]]
+type = "erase"
+region = { box = [974, 704, 1012, 738] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [995, 696, 1005, 706], sigma = 1.0, gain = 1.0, seed = 2521 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-votdermo.png"
+fit = "fit"
+quad = [[975, 737], [975, 705], [1011, 705], [1011, 737]]
+recolour = { mode = "set", colour = [80, 70, 64] }
+
+[[texture.op]]
+type = "erase"
+region = { box = [980, 758, 1017, 791] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [1000, 791, 1010, 801], sigma = 1.0, gain = 1.0, seed = 2522 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-votdermo.png"
+fit = "fit"
+quad = [[1016, 759], [1016, 790], [981, 790], [981, 759]]
+recolour = { mode = "set", colour = [80, 70, 64] }
+
+[[texture.op]]
+type = "erase"
+region = { box = [952, 980, 984, 1017] }
+mask = { kind = "luminance", max = 150, grow = 1 }
+method = "pullpush"
+grain = { ref = [978, 998, 988, 1008], sigma = 1.0, gain = 1.0, seed = 2523 }
+
+[[texture.op]]
+type = "asset"
+path = "0556-khren.png"
+fit = "fit"
+quad = [[953, 1016], [953, 981], [983, 981], [983, 1016]]
+recolour = { mode = "set", colour = [84, 66, 70] }

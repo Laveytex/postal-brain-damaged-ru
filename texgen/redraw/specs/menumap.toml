@@ -1,0 +1,119 @@
+# 0114 Menu_Map (256 px): small red hand-written labels at many angles (user: translate all). Each label: red ink
+# erased by pull-push inside its own region, new label = hard-pixel Ink Free, 5x9 pixel capitals (pixel_text.py g59) for USA (smooth turn) / EARTH (shear, thickened by
+# 1 px) / BASE / CANAL, hand-drawn 3-5x5 pixel capitals
+# (pixel_text.py u45) for the small ones (КИТАЙ, НАШ КИТАЙ, США, НЕФТЬ ЗАЛИВ), those turned by exact 90° plus a
+# pixel shear for the rest of the angle (rot_asset shear) so the 5-px letters stay intact; sized to the old label's length, turned
+# to its angle with nearest-neighbour sampling (assets 0114-*.png from pixel_ttf.py + stack_assets.py + rot_asset.py),
+# centred on the old label, red (180,22,22). Kept: compass N, the small red marker, flag, the faint «FREE…» note next
+# to the dashed border (illegible).
+
+[[texture]]
+id = "0114"
+
+# USA -> США
+[[texture.op]]
+type = "erase"
+region = { box = [12, 20, 39, 55] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "patch"
+patch = 3
+seed = 1141
+# donors: plain scroll only (the dark-blue background around the scroll must not leak in)
+source = [[8, 4, 12, 11], [5, 10, 15, 14], [35, 13, 42, 17], [41, 16, 45, 23], [44, 19, 51, 26], [17, 19, 21, 23], [8, 52, 12, 56], [11, 55, 18, 65], [17, 61, 21, 65]]
+
+[[texture.op]]
+type = "asset"
+path = "0114-usa.png"
+fit = "fixed"
+box = [14, 25, 33, 45]
+
+# CHINA -> КИТАЙ
+[[texture.op]]
+type = "erase"
+region = { box = [100, 40, 120, 66] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-china.png"
+fit = "fixed"
+box = [100, 43, 118, 66]
+
+# OUR CHINA -> НАШ / КИТАЙ (the arrow stays)
+[[texture.op]]
+type = "erase"
+region = { poly = [[139, 43], [153, 43], [153, 72], [135, 72], [135, 47], [139, 47]] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-ourchina.png"
+fit = "fixed"
+box = [134, 48, 155, 71]
+
+# BASE -> БАЗА
+[[texture.op]]
+type = "erase"
+region = { box = [40, 69, 59, 102] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-base.png"
+fit = "fixed"
+box = [43, 74, 55, 97]
+
+# US -> США
+[[texture.op]]
+type = "erase"
+region = { box = [46, 114, 61, 137] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-us.png"
+fit = "fixed"
+box = [50, 119, 58, 133]
+
+# OIL GULF -> НЕФТЬ / ЗАЛИВ
+[[texture.op]]
+type = "erase"
+region = { box = [153, 112, 172, 138] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-oilgulf.png"
+fit = "fixed"
+box = [155, 114, 170, 136]
+
+# CANAL -> КАНАЛ
+[[texture.op]]
+type = "erase"
+region = { box = [150, 155, 174, 185] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-canal.png"
+fit = "fixed"
+box = [150, 156, 174, 185]
+
+# EARTH -> ЗЕМЛЯ
+[[texture.op]]
+type = "erase"
+region = { box = [125, 222, 172, 246] }
+mask = { kind = "channel_dominance", channel = "r", ratio = 1.8, min = 70, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "0114-earth.png"
+fit = "fixed"
+box = [129, 226, 163, 241]

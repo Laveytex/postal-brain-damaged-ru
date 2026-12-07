@@ -1,0 +1,112 @@
+# 0300/1009/1153/1291 DLC_BeachdayMoloWood* (lifeguard tower, four colour variants, identical layout): GUARD -> СПАСАТЕЛЬ,
+# HLEP (deliberate typo) -> ПОМГИТЕ. Thin white monoline letters on a flat panel colour: erase = flat fill with the ring
+# median (panel colour differs per variant); a TTF at 9 px goes grey and soft, so the new words are 1-px pixel
+# lettering drawn like the original (assets guard-*.png from host helper pixel_text.py), white.
+
+[[texture]]
+id = "0300"
+
+[[texture.op]]
+type = "erase"
+region = { box = [795, 756, 849, 771] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-spasatel.png"
+fit = "fixed"
+box = [795, 759, 848, 768]
+
+[[texture.op]]
+type = "erase"
+region = { box = [859, 777, 896, 790] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-pomgite.png"
+fit = "fixed"
+box = [859, 779, 895, 787]
+
+[[texture]]
+id = "1009"
+
+[[texture.op]]
+type = "erase"
+region = { box = [795, 756, 849, 771] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-spasatel.png"
+fit = "fixed"
+box = [795, 759, 848, 768]
+
+[[texture.op]]
+type = "erase"
+region = { box = [859, 777, 896, 790] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-pomgite.png"
+fit = "fixed"
+box = [859, 779, 895, 787]
+
+[[texture]]
+id = "1153"
+
+[[texture.op]]
+type = "erase"
+region = { box = [795, 756, 849, 771] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-spasatel.png"
+fit = "fixed"
+box = [795, 759, 848, 768]
+
+[[texture.op]]
+type = "erase"
+region = { box = [859, 777, 896, 790] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-pomgite.png"
+fit = "fixed"
+box = [859, 779, 895, 787]
+
+[[texture]]
+id = "1291"
+
+[[texture.op]]
+type = "erase"
+region = { box = [795, 756, 849, 771] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-spasatel.png"
+fit = "fixed"
+box = [795, 759, 848, 768]
+
+[[texture.op]]
+type = "erase"
+region = { box = [859, 777, 896, 790] }
+mask = { kind = "luminance", min = 175, grow = 1 }
+method = "flat"
+
+[[texture.op]]
+type = "asset"
+path = "guard-pomgite.png"
+fit = "fixed"
+box = [859, 779, 895, 787]

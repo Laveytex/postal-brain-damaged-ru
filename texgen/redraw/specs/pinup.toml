@@ -1,0 +1,24 @@
+# 1386 PinUp_Girl_BC: BADA BOOM (white pixel letters on a red label, two lines turned 90° CW: BADA = right column,
+# BOOM = left column, shifted down) -> БАДА / БУМ: hard-pixel Verdana Bold 8 turned 90° CW (assets 1386-*.png from
+# pixel_ttf.py), colour (247,215,214).
+
+[[texture]]
+id = "1386"
+
+[[texture.op]]
+type = "erase"
+region = { box = [231, 144, 254, 180] }
+mask = { kind = "luminance", min = 160, grow = 1 }
+method = "pullpush"
+
+[[texture.op]]
+type = "asset"
+path = "1386-bada.png"
+fit = "fixed"
+box = [244, 146, 251, 170]
+
+[[texture.op]]
+type = "asset"
+path = "1386-bum.png"
+fit = "fixed"
+box = [235, 154, 241, 172]

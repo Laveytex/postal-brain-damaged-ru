@@ -1,0 +1,119 @@
+# 1636 Mages_camp_Tower + 1801 Refugees_camp_Tower (same layout): chalk graffiti POR FAVOR / DON'T / EXPLODES!
+# (mirrored and turned: readable after mirror + 90° CCW, i.e. the texture is the transpose of the readable view) ->
+# ПОЖАЛУЙСТА / НЕ / ВЗРЫВАТЬ! (user's wording 2026-10-19): chalk sheet drawn by ChatGPT (imgloop job postal-ru-chalk v1;
+# assets 1636-chalk-1..3.png), one transposing quad per line, kept inside the gravel tile (y 684–747, the old text area); the chalk-drawn bracket on the right stays. The rusty tile
+# is refilled by patch from its text-free margins.
+
+[[texture]]
+id = "1636"
+
+[[texture.op]]
+type = "erase"
+region = { box = [359, 682, 388, 758] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 16361
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [386, 682, 400, 723] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 16362
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [399, 682, 418, 742] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 16363
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-1.png"
+fit = "fit"
+quad = [[362, 685], [362, 745], [381, 745], [381, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-2.png"
+fit = "fit"
+quad = [[387, 685], [387, 701], [397, 701], [397, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-3.png"
+fit = "fit"
+quad = [[401, 685], [401, 741], [416, 741], [416, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]
+
+[[texture]]
+id = "1801"
+
+[[texture.op]]
+type = "erase"
+region = { box = [359, 682, 388, 758] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 18011
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [386, 682, 400, 723] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 18012
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "erase"
+region = { box = [399, 682, 418, 742] }
+mask = { kind = "luminance", min = 150, grow = 1 }
+method = "patch"
+patch = 5
+seed = 18013
+source = [[355, 668, 360, 760], [355, 668, 425, 682], [386, 747, 425, 760]]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-1.png"
+fit = "fit"
+quad = [[362, 685], [362, 745], [381, 745], [381, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-2.png"
+fit = "fit"
+quad = [[387, 685], [387, 701], [397, 701], [397, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]
+
+[[texture.op]]
+type = "asset"
+path = "1636-chalk-3.png"
+fit = "fit"
+quad = [[401, 685], [401, 741], [416, 741], [416, 685]]
+recolour = { mode = "set", colour = [238, 236, 232] }
+stroke = 1
+stroke_colour = [214, 210, 204]

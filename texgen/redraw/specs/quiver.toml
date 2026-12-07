@@ -1,0 +1,50 @@
+# 1062 ammo_bow (quiver icon): FUCK (grey letters on the black strap, the strap bends: F sits higher and steeper)
+# -> ХРЕН: one word, letters together, following the strap's arc (user 2026-10-19): circle fitted to the old letter
+# centres (c 255.9,165.5, R 35.6), one Arial Bold letter per tangent quad, equal 8.2-px steps,
+# grey (118,124,120). The strap under the old letters is filled flat strap black (pull-push smeared the green edging in).
+
+[[texture]]
+id = "1062"
+
+[[texture.op]]
+type = "erase"
+region = { poly = [[216, 176], [226, 175], [233, 186], [262, 196], [262, 208], [246, 206], [228, 202], [218, 190]] }
+mask = { kind = "all", grow = 1, of = [ { kind = "luminance", min = 90 }, { kind = "saturation", max = 30 } ] }
+method = "flat"
+colour = [18, 18, 18]
+
+[[texture.op]]
+type = "text"
+text = "Х"
+font = "arialbd.ttf"
+fit = "fill_box"
+quad = [[228.9, 181.7], [232.8, 187.0], [225.9, 192.1], [222.0, 186.8]]
+colour = [118, 124, 120]
+region = { box = [214, 172, 264, 210] }
+
+[[texture.op]]
+type = "text"
+text = "Р"
+font = "arialbd.ttf"
+fit = "fill_box"
+quad = [[233.3, 187.4], [238.3, 191.7], [232.8, 198.3], [227.7, 194.0]]
+colour = [118, 124, 120]
+region = { box = [214, 172, 264, 210] }
+
+[[texture.op]]
+type = "text"
+text = "Е"
+font = "arialbd.ttf"
+fit = "fill_box"
+quad = [[238.9, 192.0], [244.7, 195.0], [240.9, 202.7], [235.0, 199.7]]
+colour = [118, 124, 120]
+region = { box = [214, 172, 264, 210] }
+
+[[texture.op]]
+type = "text"
+text = "Н"
+font = "arialbd.ttf"
+fit = "fill_box"
+quad = [[245.3, 195.2], [251.8, 196.7], [249.8, 205.1], [243.3, 203.6]]
+colour = [118, 124, 120]
+region = { box = [214, 172, 264, 210] }
